@@ -12,7 +12,7 @@ Built with [Streamlit](https://streamlit.io). Data sourced from the [Achieve the
 | 💻 **Source code** | https://github.com/kesha-at-m42/ccss-standards-browser |
 
 > The live app updates automatically whenever changes are pushed to the `master` branch.
-> Access is invite-only — request access from [@kesha-at-m42](https://github.com/kesha-at-m42).
+> **Access is invite-only.** To get access to the live app, message Kesha — she'll add your email in Streamlit's sharing settings.
 
 ## What's inside
 
@@ -20,6 +20,14 @@ Built with [Streamlit](https://streamlit.io). Data sourced from the [Achieve the
 - **ELA Standards** — browse by grade and strand (Reading, Writing, Speaking, Language).
 - **Modeling Tasks** — 17 real-world open-ended problems tagged ★, organized by HS course sequence.
 - **Search** — full-text search across all Math and ELA standards.
+
+## Using with AI (Claude, ChatGPT, etc.)
+
+To load this dataset as context for an AI assistant:
+
+- **For schema and structure questions** — paste `ccss_context.md` into the conversation. It explains the full data model, field meanings, and how to query across tables without needing the raw JSON.
+- **For specific standard lookups** — attach the relevant CSV (e.g. `math_standards.csv`) and ask your question.
+- **For deep analysis** — the full `coherence_map.json` (2.3MB) can be attached to Claude's context directly.
 
 ## Run locally
 
