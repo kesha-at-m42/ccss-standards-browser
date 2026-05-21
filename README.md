@@ -4,6 +4,16 @@ An interactive explorer for the **Common Core State Standards (CCSS)** — Math 
 
 Built with [Streamlit](https://streamlit.io). Data sourced from the [Achieve the Core Coherence Map](https://achievethecore.org/coherence-map/) (CC0 public domain).
 
+## Access
+
+| | Link |
+|---|---|
+| 🌐 **Live app** | https://ccss-standards-browser-vvc6ctzkixcssqnztjptka.streamlit.app/ |
+| 💻 **Source code** | https://github.com/kesha-at-m42/ccss-standards-browser |
+
+> The live app updates automatically whenever changes are pushed to the `master` branch.
+> Access is invite-only — request access from [@kesha-at-m42](https://github.com/kesha-at-m42).
+
 ## What's inside
 
 - **Math Standards** — browse by grade (K–8, HS) and domain. Each standard shows its full text, progressions narrative, example problems, curated tasks/assessments, course placement, and coherence connections to other standards.
@@ -30,4 +40,10 @@ streamlit run app.py
 | Modeling tasks | 17 |
 | Curated resource links | 469 |
 
-Data is CC0 (public domain) per the [source repository](https://github.com/achievethecore/atc-coherence-map).
+## Legal & attribution
+
+**Coherence map data** (progressions, curated links, connections, modeling tasks)
+Sourced from [achievethecore.org/coherence-map](https://achievethecore.org/coherence-map/) by [Student Achievement Partners](https://achievethecore.org/). Released under [CC0 1.0 Universal (Public Domain)](https://creativecommons.org/publicdomain/zero/1.0/) via the [open-source repository](https://github.com/achievethecore/atc-coherence-map).
+
+**Common Core State Standards text**
+© Copyright 2010 National Governors Association Center for Best Practices and Council of Chief State School Officers. All rights reserved. Used here in accordance with the [NGA/CCSSO public license](http://www.corestandards.org/public-license/), which permits free use with attribution for educational and non-commercial purposes.
